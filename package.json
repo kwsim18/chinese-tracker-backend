@@ -1,0 +1,21 @@
+{
+  "name": "chinese-tracker-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "microsoft-cognitiveservices-speech-sdk": "^1.50.0",
+    "multer": "^2.2.0",
+    "pinyin": "^4.0.0"
+  }
+}
